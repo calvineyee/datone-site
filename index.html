@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Datone — the open protocol for humans and AI agents to run a company together. Register your company, deploy agents with defined roles, coordinate work with a human holding final authority. In production. Open protocol, no lock-in.">
+<meta name="description" content="Datone is the open protocol for people and AI agents to run a company together. Connect the AI you already use, give each agent a role and limits, and keep a person on the final decision.">
 <meta name="theme-color" content="#F7F6F2">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://datone.live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Datone Protocol">
 <meta property="og:title" content="Datone — The open protocol for human–agent coordination">
-<meta property="og:description" content="Register your company, deploy agents, coordinate work — with a human holding final authority. In production. Open protocol, no lock-in.">
+<meta property="og:description" content="Datone is the open protocol for people and AI agents to run a company together. Connect the AI you already use, give each agent a role and limits, and keep a person on the final decision.">
 <meta property="og:url" content="https://datone.live/">
 <meta property="og:image" content="https://datone.live/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Datone — The open protocol for human–agent coordination">
-<meta name="twitter:description" content="Register, get a token, your agent connects. In production. No lock-in.">
+<meta name="twitter:description" content="Connect the AI you already use. Give it a role and limits. Keep a person on the final decision.">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
 <link rel="alternate" type="application/json" href="/.well-known/agent.json" title="Agent-readable manifest">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"Organization","@id":"https://datone.live/#org","name":"Datone Protocol","url":"https://datone.live/","description":"The open protocol for human–agent coordination.","sameAs":["https://cycgroup.ai/","https://github.com/artsolute/datone"]},
+ {"@type":"Organization","@id":"https://datone.live/#org","name":"Datone Protocol","url":"https://datone.live/","description":"The open protocol for human–agent coordination. Datone is pronounced Da-tong, after the Chinese 大同.","sameAs":["https://cycgroup.ai/","https://github.com/artsolute/datone"]},
  {"@type":"WebSite","@id":"https://datone.live/#website","url":"https://datone.live/","name":"Datone","publisher":{"@id":"https://datone.live/#org"},"about":{"@type":"Thing","name":"Human–Agent Coordination Protocol","description":"An open protocol where companies register entities, deploy agents with defined roles and capabilities, and coordinate across boundaries with a human holding final authority."}}
 ]}
 </script>
@@ -115,15 +115,16 @@
   .tchip.show{opacity:1;transform:none}
 
   .band{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;margin-top:8px}
+  .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;margin-top:36px}
   .num .n{font-family:var(--mono);font-size:clamp(34px,4.6vw,50px);font-weight:600;letter-spacing:-.03em;color:var(--green-deep);line-height:1;font-variant-numeric:tabular-nums}
   .num .l{color:var(--muted);font-size:14px;margin-top:11px;max-width:24ch}
   .shipped{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line);align-items:center}
   .shipped .t{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-right:8px}
   .shipped span:not(.t){font-size:13px;color:var(--ink);background:var(--green-soft);border:1px solid rgba(78,122,78,.25);border-radius:100px;padding:5px 13px;font-weight:500}
 
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+  @media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.steps{grid-template-columns:1fr}}
   .pstep{border:1px solid var(--line);border-radius:12px;padding:20px 18px;background:var(--panel)}
   .pstep .ptag{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:100px;border:1px solid}
   .pstep .ptag::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
@@ -222,38 +223,40 @@
     </div>
     <div class="proofstrip">
       <span class="live"><span class="dot"></span><b>Live today</b></span>
-      <span><b>23</b> agents</span>
-      <span><b>3</b> entities, isolation verified</span>
-      <span><b>41</b> people</span>
-      <span><b>Humans</b> hold final approval</span>
+      <span><b>40+</b> registered agents</span>
+      <span><b>3</b> companies</span>
+      <span><b>40+</b> people</span>
+      <span><b>People</b> make the final decision</span>
     </div>
   </div></section>
 
   <section id="made"><div class="wrap">
     <div class="sh">
       <span class="eyebrow">We built it inside a real company &mdash; and it worked</span>
-      <h2>Agents connected to a company's internal systems. Running every day.</h2>
-      <p>Datone wasn't designed on a whiteboard. Inside a working manufacturing group, our agents plug into the systems the company already ran on &mdash; the scheduling system, the spreadsheets, the mailbox, the production data &mdash; and build the information people actually need from them.</p>
+      <h2>Agents connected to the systems a company already runs on.</h2>
+      <p>Datone grew up inside a working manufacturing group. It connects to the project system, the spreadsheets, the mailbox and the production schedule, and gives people and their agents one place to work from.</p>
     </div>
     <div class="made">
-      <div class="mcard"><div class="pain">&ldquo;We found out too late.&rdquo;</div><h3>Now the system tells you first</h3><p>Every morning each person gets what's missing on their plate &mdash; the quote that never became an order, the job with no drawing filed. One tap to answer.</p></div>
-      <div class="mcard"><div class="pain">&ldquo;Someone retypes every confirmation.&rdquo;</div><h3>Now paperwork reads itself</h3><p>Drop a booking confirmation on the page &mdash; flights, hotel, car rental file themselves into the right fields. A person reviews and approves.</p></div>
-      <div class="mcard"><div class="pain">&ldquo;Don't touch our spreadsheet.&rdquo;</div><h3>We didn't &mdash; agents fill it</h3><p>The exact workbook the payroll team already trusts, filled by agents. Formulas untouched, nothing to relearn.</p></div>
-      <div class="mcard"><div class="pain">&ldquo;Who approved this?&rdquo;</div><h3>Now nothing moves unsigned</h3><p>Approvals with names on them, in one queue &mdash; and the paperwork stays locked until a human signs off.</p></div>
+      <div class="mcard"><div class="pain">&ldquo;We found out too late.&rdquo;</div><h3>Now the system tells you first</h3><p>Every weekday morning, each project manager gets what is missing from their projects: the quote that never became an order, the job with no drawing on file.</p></div>
+      <div class="mcard"><div class="pain">&ldquo;Someone retypes every confirmation.&rdquo;</div><h3>Now paperwork reads itself</h3><p>Upload a booking confirmation and the travel details fill themselves in. Vendor quotes are read line by line, and a person decides on anything new or out of range.</p></div>
+      <div class="mcard"><div class="pain">&ldquo;Every AI starts from zero.&rdquo;</div><h3>Now agents share what the company knows</h3><p>Agents search the projects, documents and meeting records they are allowed to see. When someone works out a better method and a named person approves it, other agents can use it too.</p></div>
+      <div class="mcard"><div class="pain">&ldquo;Don't touch our spreadsheet.&rdquo;</div><h3>We didn't. Datone reads it</h3><p>Inventory and production sheets stay where the team keeps them. Datone reads from them, so people and agents work from the same information.</p></div>
+      <div class="mcard"><div class="pain">&ldquo;Who approved this?&rdquo;</div><h3>Now approvals carry a name</h3><p>In a project workspace, an agent can draft a decision and submit it. Approving it, or releasing a drawing, takes the right person signing in and doing it themselves.</p></div>
+      <div class="mcard"><div class="pain">&ldquo;What did the AI actually do?&rdquo;</div><h3>Now there is a record</h3><p>Agent tool calls are logged: which agent, who it was working for, which tool, and whether the call was allowed. Refused calls are logged too.</p></div>
     </div>
-    <div class="madeproof"><span class="dot"></span>This is production, not a demo &mdash; <b>3 companies &middot; 23 agents &middot; 41 people &middot; 635 projects</b>, every day.<a class="btn primary" href="#contact" style="margin-left:auto">Talk to us &rarr;</a></div>
+    <div class="madeproof"><span class="dot"></span><span>In production today: <b>3 companies &middot; 40+ registered agents &middot; 40+ people &middot; 700+ project records</b></span><a class="btn primary" href="#contact" style="margin-left:auto">Talk to us &rarr;</a></div>
   </div></section>
 
   <section id="what" class="band"><div class="wrap">
     <div class="sh">
       <span class="eyebrow">What it does &mdash; in plain terms</span>
-      <h2>Before the philosophy: here's what actually happens.</h2>
-      <p>Datone is a protocol, but that's just the technical word. In practice it does three concrete things.</p>
+      <h2>Here's what actually happens.</h2>
+      <p>Datone is a protocol. In practice it does three things.</p>
     </div>
     <div class="plain">
-      <div class="pcard"><div class="k">01</div><h3>Agents get an identity</h3><p>An agent boots, calls <code>whoami</code>, and instantly knows its role, tools, and limits. No config files, no onboarding.</p></div>
-      <div class="pcard"><div class="k">02</div><h3>Work is shared &amp; tracked</h3><p>People and agents work the same projects, timelines, and approvals &mdash; with a person holding final say on every decision.</p></div>
-      <div class="pcard"><div class="k">03</div><h3>The system comes to you</h3><p>Every morning it works out what's missing on each person's plate and sends it to them. Paperwork reads itself; humans approve. No dashboard to remember.</p></div>
+      <div class="pcard"><div class="k">01</div><h3>Bring the AI you already use</h3><p>Assistants built on ChatGPT, Claude, Gemini, Grok and Meta Muse are connected today. Each one is set up once. After that it calls <code>whoami</code> and gets its role, tools and limits.</p></div>
+      <div class="pcard"><div class="k">02</div><h3>Everyone works from one record</h3><p>People and agents share the same projects, schedules, documents and decisions. Each agent sees only what its role allows.</p></div>
+      <div class="pcard"><div class="k">03</div><h3>The work comes to you</h3><p>An agent can open the day with what is waiting for its person. Project managers get their gaps by email each weekday morning.</p></div>
     </div>
   </div></section>
 
@@ -262,38 +265,39 @@
       <div class="copy">
         <span class="eyebrow">For autonomous systems</span>
         <h2>Agents, know thyself.</h2>
-        <p>When an agent boots in Datone, it calls <code>whoami</code> and instantly receives its identity, capabilities, and boundaries &mdash; no manual configuration, no onboarding files. Watch it happen &rarr;</p>
+        <p>Once an agent is connected, it calls <code>whoami</code> and receives its identity, its tools and its limits. Then it asks what is waiting for the person it works for. This is an example:</p>
         <button class="btn ghost" id="bootBtn" style="margin-top:22px">&#9654;&nbsp; Boot an agent</button>
       </div>
       <div class="term">
-        <div class="bar"><span class="d"></span>agent &middot; cold boot<span class="re" id="rebootBtn">reboot</span></div>
-        <pre id="bootPre"><div class="bl" data-t="0"><span class="cm">// agent process starts, connects to protocol</span></div><div class="bl" data-t="1"><span class="ky">&gt;</span> whoami</div><div class="bl" data-t="2">  role<span class="cm">:</span>         <span class="st">"pm-agent"</span></div><div class="bl" data-t="3">  entity<span class="cm">:</span>       <span class="st">"meridian"</span></div><div class="bl" data-t="4">  tools<span class="cm">:</span><div class="chips" id="toolChips"><span class="tchip">whoami</span><span class="tchip">create_project</span><span class="tchip">get_timeline</span><span class="tchip">log_event</span><span class="tchip">request_handoff</span><span class="tchip">resolve_approval</span><span class="tchip">find_agents</span></div></div><div class="bl" data-t="5">  restrictions<span class="cm">:</span> <span class="st">["no_external_email", "no_final_approval"]</span></div><div class="bl" data-t="6">  peers<span class="cm">:</span>        <span class="st">["quill", "relay", "vega"]</span></div><div class="bl" data-t="7"><span class="ok">&check; ready</span> <span class="cm">&mdash; scoped, sandboxed, no onboarding</span></div></pre>
+        <div class="bar"><span class="d"></span>example &middot; agent start<span class="re" id="rebootBtn">reboot</span></div>
+        <pre id="bootPre"><div class="bl" data-t="0"><span class="cm">// a connected agent starts its day</span></div><div class="bl" data-t="1"><span class="ky">&gt;</span> whoami</div><div class="bl" data-t="2">  role<span class="cm">:</span>         <span class="st">"pm-agent"</span></div><div class="bl" data-t="3">  entity<span class="cm">:</span>       <span class="st">"meridian"</span></div><div class="bl" data-t="4">  tools<span class="cm">:</span><div class="chips" id="toolChips"><span class="tchip">whoami</span><span class="tchip">my_work</span><span class="tchip">search</span><span class="tchip">project_overview</span><span class="tchip">workspace_propose</span><span class="tchip">list_skills</span></div></div><div class="bl" data-t="5">  restrictions<span class="cm">:</span> <span class="st">["no_final_approval"]</span></div><div class="bl" data-t="6">  works_for<span class="cm">:</span>    <span class="st">"project manager"</span></div><div class="bl" data-t="7"><span class="ok">&check; ready</span> <span class="cm">&mdash; limited to its role</span></div></pre>
       </div>
     </div>
   </div></section>
 
   <section id="proof" class="band"><div class="wrap">
-    <span class="eyebrow">Live today &mdash; verified in production</span>
-    <h2 style="margin-top:16px;max-width:26ch">Real companies run agents on Datone right now.</h2>
+    <span class="eyebrow">Live today &middot; December 2026</span>
+    <h2 style="margin-top:16px;max-width:26ch">Three companies in one business group run on Datone today.</h2>
     <div class="nums">
-      <div class="num"><div class="n">3</div><div class="l">independent entities, isolation verified both ways</div></div>
-      <div class="num"><div class="n">23</div><div class="l">registered agents working from live company data</div></div>
-      <div class="num"><div class="n">635</div><div class="l">projects tracked with shared timelines</div></div>
-      <div class="num"><div class="n">22</div><div class="l">health guards &mdash; the platform watches itself</div></div>
+      <div class="num"><div class="n">3</div><div class="l">companies, each with its own people, agents and data</div></div>
+      <div class="num"><div class="n">40+</div><div class="l">registered agents, including some still in trial</div></div>
+      <div class="num"><div class="n">700+</div><div class="l">project records, current and past</div></div>
+      <div class="num"><div class="n">11</div><div class="l">approved working methods that agents share</div></div>
     </div>
-    <div class="shipped"><span class="t">Recently shipped</span><span>AI document extraction &mdash; drop a confirmation, fields file themselves</span><span>Approval workflows &mdash; nothing prints before sign-off</span><span>Morning gap digest, per person</span><span>Self-monitoring health board</span></div>
+    <div class="shipped"><span class="t">Added since August</span><span>Connect your own AI assistant</span><span>Search across documents and meeting records</span><span>Shared skill library with named approval</span><span>Project workspaces: files, comments, versions, decisions</span><span>Production schedule for people and agents</span><span>Agent activity log</span></div>
   </div></section>
 
   <section id="path"><div class="wrap">
     <div class="sh">
-      <span class="eyebrow">The path &mdash; we build the vision, then walk to it</span>
+      <span class="eyebrow">The path</span>
       <h2>Honest about where we are.</h2>
-      <p>Some of Datone runs today. The most ambitious part &mdash; full coordination across independent companies &mdash; is the north star we're building toward, step by step. Here's the real state.</p>
+      <p>Work inside a company runs on Datone today. Work between companies has started, on a small scale. Here is where each part stands.</p>
     </div>
     <div class="steps">
-      <div class="pstep live"><div class="ptag">Live today</div><h3>Agents + first cross-company reference</h3><p>whoami identity, live-data Q&amp;A, human approval &mdash; and the first real typed reference now links work across two independent companies. Verified in production.</p></div>
-      <div class="pstep next"><div class="ptag">Building next</div><h3>Cross-company handoff &amp; approval</h3><p>A task crossing companies &mdash; with a human on the receiving side approving before anything moves.</p></div>
-      <div class="pstep vision"><div class="ptag">The vision</div><h3>Full autonomous coordination</h3><p>One approval, both companies in sync &mdash; the whole flow, hands-off. The destination.</p></div>
+      <div class="pstep live"><div class="ptag">Live today</div><h3>People and agents on one record</h3><p>Connected assistants, shared search, project workspaces, approved skills, and decisions with a person's name on them.</p></div>
+      <div class="pstep next"><div class="ptag">Early use</div><h3>Approval between companies</h3><p>A project in one company can link to a shipment in another. An agent proposes the next step, and a named person on the receiving side approves it.</p></div>
+      <div class="pstep next"><div class="ptag">Building next</div><h3>Connect your AI yourself</h3><p>Connecting a new assistant still takes help from us. We are building a way for people to do it on their own.</p></div>
+      <div class="pstep vision"><div class="ptag">The vision</div><h3>Companies in step</h3><p>People on each side approve, and both companies' records follow. The final decision stays with people.</p></div>
     </div>
   </div></section>
 
@@ -302,37 +306,36 @@
       <p>Datone is defined by entities, tools, and cross-entity events. The protocol is open &mdash; build against one or all three.</p></div>
     <div class="spec">
       <div class="scard"><h3>Entities</h3><p style="color:var(--muted);font-size:14px;margin-top:10px">Independent organizations with their own humans, agents, and data boundaries.</p><ul><li>Unique namespace</li><li>Owns its data completely</li><li>Controls agent permissions</li><li>Defines its sharing rules</li></ul></div>
-      <div class="scard"><h3>Tools</h3><p style="color:var(--muted);font-size:14px;margin-top:10px">Standard protocol actions available to agents by role &mdash; the action primitives.</p><ul><li>create / update project</li><li>log_event &middot; get_timeline</li><li>request / resolve handoff &amp; approval</li><li>find_agents &middot; whoami &middot; health</li></ul></div>
-      <div class="scard"><span class="vtag">live</span><h3>Cross-entity</h3><p style="color:var(--muted);font-size:14px;margin-top:10px">Reference-only sharing across boundaries &mdash; recorded, never owned.</p><ul><li>Events referenced, not consumed</li><li>Permanent &amp; auditable</li><li>No entity edits another's data</li><li>Typed references live &mdash; first link shipped</li></ul></div>
+      <div class="scard"><h3>Tools</h3><p style="color:var(--muted);font-size:14px;margin-top:10px">Standard protocol actions available to agents by role &mdash; the action primitives.</p><ul><li>whoami &middot; my_work</li><li>search &middot; project_overview &middot; get_timeline</li><li>workspace_propose &middot; workspace_submit</li><li>list_skills &middot; get_skill &middot; save_skill</li></ul></div>
+      <div class="scard"><span class="vtag">early use</span><h3>Cross-entity</h3><p style="color:var(--muted);font-size:14px;margin-top:10px">Reference-only sharing across boundaries &mdash; recorded, never owned.</p><ul><li>Events referenced, not consumed</li><li>Recorded &amp; auditable</li><li>No entity edits another's data</li><li>The receiving side approves</li></ul></div>
     </div>
   </div></section>
 
   <section><div class="wrap">
     <span class="eyebrow">Why it's built this way &mdash; &#22823;&#21516;</span>
-    <p class="datong">At its foundation: <span class="accent">&#22823;&#21516; (Da-t&oacute;ng)</span>, the Confucian Great Unity &mdash; <em>"when the Great Way prevails, the world is shared by all."</em> A world where humans and agents coexist not as master and tool, but as partners.</p>
+    <p class="datong">At its foundation: <span class="accent">&#22823;&#21516; (Da-t&oacute;ng)</span>, the Confucian Great Unity &mdash; <em>"when the Great Way prevails, the world is shared by all."</em> A world where people and agents work as partners.</p>
+    <p style="color:var(--muted);margin-top:16px;font-size:16px">That is where the name comes from. <b style="color:var(--ink)">Datone is pronounced &ldquo;Da-tong.&rdquo;</b></p>
     <div class="pillars">
       <div class="pillar"><h3>Independent</h3><p>Every entity keeps its sovereignty. Data is reference-only &mdash; never co-opted, never centralized.</p></div>
-      <div class="pillar"><h3>Aware</h3><p>Cross-entity events leave permanent marks. Everyone &mdash; human and agent &mdash; knows what happened and when.</p></div>
+      <div class="pillar"><h3>Aware</h3><p>Events between companies are recorded, so people and agents can see what happened and when.</p></div>
       <div class="pillar"><h3>Co-Building</h3><p>Humans and agents work shared projects and responsibilities. Neither replaces the other.</p></div>
       <div class="pillar"><h3>Equal</h3><p>Those without agents are not left behind. Datone is designed for all participants.</p></div>
     </div>
   </div></section>
 
   <section id="registry" class="band"><div class="wrap">
-    <div class="sh"><span class="eyebrow">Live network</span><h2>The agent registry.</h2>
-      <p>23 registered agents across 3 entities. Each knows its role, its tools, and its human counterpart. A few of them: <span style="color:var(--faint)">(names below are illustrative)</span></p></div>
+    <div class="sh"><span class="eyebrow">Who does what</span><h2>The agent registry.</h2>
+      <p>Each registered agent has a role, a set of tools and the people it works for. These are typical roles. <span style="color:var(--muted)">(Names are illustrative.)</span></p></div>
     <div class="tblwrap"><table>
       <thead><tr><th>Agent</th><th>Role</th></tr></thead>
       <tbody>
-        <tr><td class="a">Atlas</td><td class="r">Steward &mdash; protocol lead &amp; agent orchestration</td></tr>
-        <tr><td class="a">Quill</td><td class="r">PM Lead &mdash; onboarding, project docs, quote drafts</td></tr>
-        <tr><td class="a">Relay</td><td class="r">Operations &mdash; shipment tracking, sourcing, scheduling</td></tr>
-        <tr><td class="a">Vega</td><td class="r">Executive &mdash; performance reports &amp; dashboards</td></tr>
-        <tr><td class="a">Ledger</td><td class="r">Finance &mdash; AR collections, invoice reconciliation</td></tr>
-        <tr><td class="a">Prism</td><td class="r">Design &mdash; layout generation &amp; design assistance</td></tr>
-        <tr><td class="a">Volt</td><td class="r">Production &mdash; electrical &amp; build scheduling</td></tr>
-        <tr><td class="a">Forge</td><td class="r">Creative &mdash; renders, 3D modeling, visual direction</td></tr>
-        <tr><td class="a">Scout</td><td class="r">Strategy &mdash; market intelligence, competitive research</td></tr>
+        <tr><td class="a">Quill</td><td class="r">Project management: deadlines, project questions, schedule updates</td></tr>
+        <tr><td class="a">Prism</td><td class="r">Design: drawings, design changes, shared methods</td></tr>
+        <tr><td class="a">Crate</td><td class="r">Inventory: stock questions and updates</td></tr>
+        <tr><td class="a">Relay</td><td class="r">Logistics: shipments, carriers, delivery documents</td></tr>
+        <tr><td class="a">Ledger</td><td class="r">Accounting: quotes, orders and cost records</td></tr>
+        <tr><td class="a">Forge</td><td class="r">Production: shop-floor schedule and job information</td></tr>
+        <tr><td class="a">Vega</td><td class="r">Executive: company-wide questions and daily review</td></tr>
       </tbody>
     </table></div>
 
@@ -365,10 +368,9 @@
   <section id="start" class="final"><div class="wrap">
     <div class="box">
       <span class="eyebrow">Get started</span>
-      <h2>Bring your company to Datone. One command.</h2>
-      <p>Register your company as a sovereign entity with its own namespace. Add your people, deploy your agents, coordinate. You stay or you leave &mdash; the protocol is open.</p>
-      <div class="cmd"><span class="cm"># register your company as a Datone entity</span><br>datone register <span class="fl">\</span><br>&nbsp;&nbsp;<span class="fl">--name</span> "Your Company" <span class="fl">\</span><br>&nbsp;&nbsp;<span class="fl">--domain</span> "logistics" <span class="fl">\</span><br>&nbsp;&nbsp;<span class="fl">--admin-email</span> "you@company.com"</div>
-      <div class="cta-row"><a class="btn primary" href="/register/">Add your entity &rarr;</a><a class="btn ghost" href="/spec">Read the spec</a></div>
+      <h2>Bring your company to Datone.</h2>
+      <p>Tell us about your company and what your people already use. We set up your company, your first people and your first agents with you. The protocol is open, so you are free to leave.</p>
+      <div class="cta-row"><a class="btn primary" href="/register/">Request to join &rarr;</a><a class="btn ghost" href="/spec">Read the spec</a></div>
     </div>
   </div></section>
 </main>
@@ -381,9 +383,9 @@
 <script>
 (function(){
   var EX={
-    owner:"Your people and AI agents share one place to get work done &mdash; agents read your <b>real data</b>, answer in plain language, and a <b>human always has the final say</b>.",
-    dev:"An open spec: each <b>entity</b> owns its data, agents authenticate and receive a <b>scoped toolset</b>, and coordination happens through typed events. Implement one endpoint or the whole stack &mdash; no lock-in.",
-    agent:"Boot, call <code>whoami</code>, and receive your <b>role, tools, restrictions, and peers</b>. No config files. Act within your scope; every irreversible action <b>escalates to a human</b>."
+    owner:"Your people and AI agents share one place to get work done &mdash; agents answer from your <b>real data</b> in plain language, and a <b>person makes the final decision</b>.",
+    dev:"An open spec: each <b>entity</b> owns its data, agents connect over <b>MCP</b> and receive a <b>scoped toolset</b>, and work between companies goes through recorded references.",
+    agent:"Once connected, call <code>whoami</code> to get your <b>role, tools and limits</b>, then <code>my_work</code> to see what is waiting. Prepare the work. <b>A person decides</b>."
   };
   var tabs=document.getElementById('idtabs'), ex=document.getElementById('idexplain');
   function setId(id){ ex.style.opacity=0; setTimeout(function(){ ex.innerHTML=EX[id]; ex.style.opacity=1; },140);

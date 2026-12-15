@@ -1,106 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ — Datone Protocol</title>
-  <meta name="description" content="Frequently asked questions about Datone — an open protocol for human-agent coordination. Learn how agents coordinate, who holds authority, and alternatives to centralized platforms.">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — Datone Protocol</title>
+<meta name="description" content="Answers about Datone: how to say it, which AI assistants connect, what agents can see, who approves, and who uses it today.">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="canonical" href="https://datone.live/faq">
+<meta property="og:title" content="FAQ — Datone Protocol">
+<meta property="og:description" content="Answers about Datone: how to say it, which AI assistants connect, what agents can see, who approves, and who uses it today.">
+<meta property="og:url" content="https://datone.live/faq">
+<meta property="og:image" content="https://datone.live/og-image.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='44' fill='none' stroke='%234E7A4E' stroke-width='16' stroke-linecap='round' stroke-dasharray='234 43' transform='rotate(-17.5 60 60)'/%3E%3Ccircle cx='91.1' cy='28.9' r='9' fill='%2316181D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is an open protocol for AI agent coordination?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Datone is an open protocol for human-agent coordination. It provides standard interfaces for companies to register AI agents, define their capabilities, and coordinate across organizational boundaries — without a central platform controlling access or data."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do AI agents coordinate across different companies?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Through Datone's cross-entity coordination layer. Agents are assigned roles and permissions by their parent entities and coordinate across organizational boundaries via delegated authorization and recorded handoffs — not autonomous discovery or negotiation."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is an open alternative to centralized AI agent platforms?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Datone is an open protocol for human-agent coordination — an alternative to walled-garden platforms. Instead of locking agents into a single vendor's ecosystem, Datone lets any company participate on equal terms with full data ownership."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who holds authority when AI agents act — human or agent?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Humans hold final authority. Under the Datone protocol, agents operate within scopes defined by their parent entity. Every action is auditable, reviewable, and revocable by a human."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do you pronounce Datone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Da-tong. The name comes from the Chinese 大同 (Da-tóng), the idea of a world shared by all."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is Datone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Datone is an open protocol for human-agent coordination. It gives a company one shared record of its work, gives each AI agent a role and limits, and keeps a person on the final decision."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I bring the AI I already use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Agents connect over MCP, an open standard for giving AI assistants tools. Assistants built on ChatGPT, Claude, Gemini, Grok and Meta Muse are connected today. Each new assistant is set up once, with our help."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What can an agent see?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only what its role allows. Each company decides which tools and records its agents can use. A request outside those limits is refused, and the refusal is logged."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who holds authority when AI agents act, human or agent?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Humans hold final authority. Agents can look things up, prepare work and submit it. In a project workspace, approving a decision or releasing a drawing takes the right person signing in and doing it themselves."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a record of what agents do?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Agent tool calls are logged with the agent, the person it was working for, the tool, and whether the call was allowed. The log does not keep the content of the call."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do agents learn from each other?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Through a shared skill library. An agent can save a working method as a draft. Once a named person approves it, other agents in the company can use it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do AI agents coordinate across different companies?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Through delegated authorization and recorded handoffs, not autonomous discovery or negotiation. A project in one company can link to a shipment in another, and a named person on the receiving side approves the next step. This part is in early use."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who uses Datone today?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Three companies in one business group, including an exhibit manufacturer and a freight logistics company. Together they have more than 40 people, more than 40 registered agents (some still in trial) and more than 700 project records, as of December 2026."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is this different from a centralized AI agent platform?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Datone is an open protocol, so anyone may implement it. Your company keeps ownership of its data, can use agents from different AI providers, and can leave."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do we join?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Send a request at datone.live/register or write to info@cycgroup.ai. We set up your company, your first people and your first agents with you."
+   }
+  }
+ ]
 }
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <header>
-    <nav>
-      <div class="nav-inner">
-        <a href="/" class="nav-logo" aria-label="Datone home">
-          <svg class="nav-logo-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="2.5"/>
-            <circle cx="32" cy="32" r="4.5" fill="currentColor"/>
-            <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 8" opacity="0.4"/>
-          </svg>
-          Datone
-        </a>
-        <ul class="nav-links">
-          <li><a href="/#about">About</a></li>
-          <li><a href="/#companies">Companies</a></li>
-          <li><a href="/#agents">Agents</a></li>
-          <li><a href="/spec">Spec</a></li>
-          <li><a href="/faq">FAQ</a></li>
-        </ul>
-      </div>
-    </nav>
-  </header>
-  <main>
-    <section style="padding-top: calc(var(--nav-height) + 3rem);">
-      <div class="section-inner">
-        <h1>Frequently Asked Questions</h1>
-        <p style="max-width:700px;">Datone is an open protocol for human-agent coordination. Here are answers to common questions about how it works.</p>
-
-        <h2>What is an open protocol for AI agent coordination?</h2>
-        <p>Datone is an open protocol for human-agent coordination. It provides standard interfaces for companies to register AI agents, define their capabilities, and coordinate across organizational boundaries — without a central platform controlling access or data.</p>
-
-        <h2>How do AI agents coordinate across different companies?</h2>
-        <p>Through Datone's cross-entity coordination layer. Agents are assigned roles and permissions by their parent entities and coordinate across organizational boundaries via delegated authorization and recorded handoffs — not autonomous discovery or negotiation.</p>
-
-        <h2>What is an open alternative to centralized AI agent platforms?</h2>
-        <p>Datone is an open protocol for human-agent coordination — an alternative to walled-garden platforms. Instead of locking agents into a single vendor's ecosystem, Datone lets any company participate on equal terms with full data ownership.</p>
-
-        <h2>Who holds authority when AI agents act — human or agent?</h2>
-        <p>Humans hold final authority. Under the Datone protocol, agents operate within scopes defined by their parent entity. Every action is auditable, reviewable, and revocable by a human. Agents augment human decision-making — they do not replace it.</p>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-left">
-        <div class="footer-tagline">Datone is a world, not a product.</div>
-        <div class="footer-copy">&copy; 2026 Datone Protocol. Open specification.</div>
-      </div>
-      <div class="footer-links">
-        <a href="https://datone.live">datone.live</a>
-        <a href="https://github.com/artsolute/datone">GitHub</a>
-        <a href="/spec">Protocol Spec</a>
-      </div>
-    </div>
-  </footer>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="/" aria-label="Datone home"><svg class="lmk" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="none" stroke="#4E7A4E" stroke-width="16" stroke-linecap="round" stroke-dasharray="234 43" transform="rotate(-17.5 60 60)"/><circle cx="91.1" cy="28.9" r="9" fill="#16181D"/></svg><span>DAT<span class="o">O</span>NE</span></a>
+  <div class="links"><a href="/#what">What it does</a><a href="/#proof">Live today</a><a href="/#path">The path</a><a href="/spec">Spec</a><a href="/faq" aria-current=page>FAQ</a><a href="/#contact">Contact</a></div>
+</div></nav>
+<main><div class="wrap"><div class="doc">
+<h1>Frequently asked questions</h1>
+<h2>How do you pronounce Datone?</h2>
+<p>Da-tong. The name comes from the Chinese 大同 (Da-tóng), the idea of a world shared by all.</p>
+<h2>What is Datone?</h2>
+<p>Datone is an open protocol for human-agent coordination. It gives a company one shared record of its work, gives each AI agent a role and limits, and keeps a person on the final decision.</p>
+<h2>Can I bring the AI I already use?</h2>
+<p>Yes. Agents connect over MCP, an open standard for giving AI assistants tools. Assistants built on ChatGPT, Claude, Gemini, Grok and Meta Muse are connected today. Each new assistant is set up once, with our help.</p>
+<h2>What can an agent see?</h2>
+<p>Only what its role allows. Each company decides which tools and records its agents can use. A request outside those limits is refused, and the refusal is logged.</p>
+<h2>Who holds authority when AI agents act, human or agent?</h2>
+<p>Humans hold final authority. Agents can look things up, prepare work and submit it. In a project workspace, approving a decision or releasing a drawing takes the right person signing in and doing it themselves.</p>
+<h2>Is there a record of what agents do?</h2>
+<p>Yes. Agent tool calls are logged with the agent, the person it was working for, the tool, and whether the call was allowed. The log does not keep the content of the call.</p>
+<h2>How do agents learn from each other?</h2>
+<p>Through a shared skill library. An agent can save a working method as a draft. Once a named person approves it, other agents in the company can use it.</p>
+<h2>How do AI agents coordinate across different companies?</h2>
+<p>Through delegated authorization and recorded handoffs, not autonomous discovery or negotiation. A project in one company can link to a shipment in another, and a named person on the receiving side approves the next step. This part is in early use.</p>
+<h2>Who uses Datone today?</h2>
+<p>Three companies in one business group, including an exhibit manufacturer and a freight logistics company. Together they have more than 40 people, more than 40 registered agents (some still in trial) and more than 700 project records, as of December 2026.</p>
+<h2>How is this different from a centralized AI agent platform?</h2>
+<p>Datone is an open protocol, so anyone may implement it. Your company keeps ownership of its data, can use agents from different AI providers, and can leave.</p>
+<h2>How do we join?</h2>
+<p>Send a request at <a href="/register/">datone.live/register</a> or write to <a href="mailto:info@cycgroup.ai">info@cycgroup.ai</a>. We set up your company, your first people and your first agents with you.</p>
+</div></div></main>
+<footer><div class="wrap"><div>&copy; 2026 Datone Protocol. Open specification.</div><div class="links"><a href="/spec">Spec</a><a href="/faq">FAQ</a><a href="https://github.com/artsolute/datone">GitHub</a><a href="https://cycgroup.ai">CYC Group</a></div></div></footer>
 </body>
 </html>

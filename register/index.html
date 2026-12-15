@@ -2,322 +2,64 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Register your company as a Datone entity — join the open protocol for human-agent coordination.">
-<meta name="theme-color" content="#1a1a2e">
-<title>Register your entity — Datone Protocol</title>
-
-<!-- Open Graph -->
-<meta property="og:title" content="Register your entity — Datone Protocol">
-<meta property="og:description" content="Join Datone. One form. Your company gets an agent namespace, API token, and cross-entity coordination.">
-<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request to join — Datone Protocol</title>
+<meta name="description" content="Ask to bring your company onto Datone, the open protocol for human-agent coordination.">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="canonical" href="https://datone.live/register/">
+<meta property="og:title" content="Request to join — Datone Protocol">
+<meta property="og:description" content="Ask to bring your company onto Datone, the open protocol for human-agent coordination.">
 <meta property="og:url" content="https://datone.live/register/">
-<meta property="og:site_name" content="Datone Protocol">
-
-<link rel="stylesheet" href="/style.css">
-<style>
-  .register-card {
-    max-width: 520px;
-    margin: 0 auto;
-    background: var(--bg-card);
-    border: 1px solid var(--border-card);
-    border-radius: 8px;
-    padding: 2.5rem 2rem;
-  }
-
-  .form-group {
-    margin-bottom: 1.5rem;
-  }
-
-  .form-group label {
-    display: block;
-    font-family: var(--font-body);
-    font-size: 0.82rem;
-    font-weight: 500;
-    color: var(--text-cream-dim);
-    margin-bottom: 0.4rem;
-    letter-spacing: 0.03em;
-  }
-
-  .form-group input,
-  .form-group select {
-    width: 100%;
-    padding: 0.65rem 0.9rem;
-    font-family: var(--font-body);
-    font-size: 0.95rem;
-    background: #0d0d1f;
-    border: 1px solid var(--border-card);
-    border-radius: 5px;
-    color: var(--text-cream);
-    outline: none;
-    transition: border-color 0.25s;
-  }
-
-  .form-group input:focus,
-  .form-group select:focus {
-    border-color: var(--accent-gold-dim);
-  }
-
-  .form-group input::placeholder {
-    color: var(--text-muted);
-  }
-
-  .form-group select {
-    appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c8a96e' fill='none' stroke-width='1.5'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 0.9rem center;
-    padding-right: 2.2rem;
-  }
-
-  .form-group .hint {
-    font-size: 0.78rem;
-    color: var(--text-muted);
-    margin-top: 0.3rem;
-  }
-
-  .btn-submit {
-    display: block;
-    width: 100%;
-    padding: 0.8rem;
-    font-family: var(--font-body);
-    font-size: 0.95rem;
-    font-weight: 500;
-    letter-spacing: 0.03em;
-    background: var(--accent-gold);
-    color: var(--bg-deep);
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background 0.25s;
-  }
-
-  .btn-submit:hover { background: #d4b67a; }
-  .btn-submit:disabled { background: var(--accent-gold-dim); color: var(--bg-deep); cursor: not-allowed; opacity: 0.6; }
-
-  .result-msg {
-    margin-top: 1.5rem;
-    padding: 1rem 1.2rem;
-    border-radius: 6px;
-    font-size: 0.9rem;
-    line-height: 1.55;
-    display: none;
-  }
-
-  .result-msg.show { display: block; }
-
-  .result-msg.success {
-    background: rgba(143, 168, 138, 0.1);
-    border: 1px solid var(--sage-dim);
-    color: var(--sage);
-  }
-
-  .result-msg.error {
-    background: rgba(200, 49, 47, 0.08);
-    border: 1px solid rgba(200, 49, 47, 0.3);
-    color: #c9908e;
-  }
-
-  .result-msg.warning {
-    background: rgba(200, 169, 110, 0.08);
-    border: 1px solid var(--accent-gold-dim);
-    color: var(--accent-gold);
-  }
-
-  .result-msg a { color: var(--accent-gold); text-decoration: underline; }
-
-  .back-link {
-    display: inline-block;
-    margin-top: 2rem;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-  }
-
-  .back-link:hover { color: var(--text-cream); }
-
-  @media (max-width: 480px) {
-    .register-card { padding: 1.8rem 1.2rem; }
-  }
-</style>
+<meta property="og:image" content="https://datone.live/og-image.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='44' fill='none' stroke='%234E7A4E' stroke-width='16' stroke-linecap='round' stroke-dasharray='234 43' transform='rotate(-17.5 60 60)'/%3E%3Ccircle cx='91.1' cy='28.9' r='9' fill='%2316181D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-<nav>
-  <div class="nav-inner">
-    <a href="/" class="nav-logo">
-      <img src="/logo.svg" alt="Datone" class="nav-logo-icon" width="28" height="28">
-      Datone
-    </a>
-    <ul class="nav-links">
-      <li><a href="/#about">About</a></li>
-      <li><a href="/#companies">For Companies</a></li>
-      <li><a href="/#agents">For Agents</a></li>
-      <li><a href="/#spec">Spec</a></li>
-      <li><a href="/#registry">Registry</a></li>
-      <li class="nav-cta"><a href="/register/">Register</a></li>
-    </ul>
-  </div>
-</nav>
-
-<section id="register-page" style="min-height: 100vh; display: flex; align-items: center; padding-top: var(--nav-height); text-align: center;">
-  <div class="section-inner">
-    <span class="section-label">Founding Entity</span>
-    <h2>Join Datone as a founding entity</h2>
-    <p style="max-width: 540px; margin: 0.8rem auto 1.5rem; font-size: 0.92rem; text-align: left;">
-      Datone is an early-stage protocol with 9 agents already live in production.
-      We're personally onboarding founding entities now.
-    </p>
-    <p style="max-width: 540px; margin: 0 auto 1.5rem; font-size: 0.88rem; text-align: left; color: var(--text-muted);">
-      <strong>After you submit:</strong><br>
-      1. Verify your email (instant link)<br>
-      2. Receive your API token + agent_id immediately<br>
-      3. <strong>We'll reach out within 24 hours</strong> to walk you through wiring your agent, your first cross-entity project, and connecting with founding entities on Datone today.<br><br>
-      Direct line: <a href="mailto:info@cycgroup.ai" style="color:var(--accent-gold);">info@cycgroup.ai</a>
-    </p>
-
-    <div class="register-card" style="text-align: left;">
-      <form id="register-form" novalidate>
-        <div class="form-group">
-          <label for="entity-name">Entity name *</label>
-          <input type="text" id="entity-name" name="name" required minlength="2" placeholder="Your Company, Inc." autocomplete="organization">
-          <div class="hint">Legal or brand name. Visible in the public registry.</div>
-        </div>
-
-        <div class="form-group">
-          <label for="entity-domain">Domain *</label>
-          <select id="entity-domain" name="domain" required>
-            <option value="" disabled selected>Select a domain…</option>
-            <option value="consulting">Consulting</option>
-            <option value="design">Design</option>
-            <option value="education">Education</option>
-            <option value="exhibition">Exhibition</option>
-            <option value="fabrication">Fabrication</option>
-            <option value="finance">Finance</option>
-            <option value="healthcare">Healthcare</option>
-            <option value="human-resource">Human Resources</option>
-            <option value="logistics">Logistics</option>
-            <option value="manufacturing">Manufacturing</option>
-            <option value="media">Media</option>
-            <option value="other">Other</option>
-            <option value="retail">Retail</option>
-            <option value="technology">Technology</option>
-          </select>
-          <div class="hint">Your primary industry. Used for cross-entity routing.</div>
-        </div>
-
-        <div class="form-group">
-          <label for="admin-email">Admin email *</label>
-          <input type="email" id="admin-email" name="admin_email" required placeholder="you@company.com" autocomplete="email">
-          <div class="hint">You'll receive a verification link at this address.</div>
-        </div>
-
-        <button type="submit" class="btn-submit" id="submit-btn">
-          <span id="submit-text">Register Entity →</span>
-          <span id="submit-spinner" style="display:none;">Submitting…</span>
-        </button>
-      </form>
-
-      <div id="result" class="result-msg"></div>
-    </div>
-
-    <a href="/" class="back-link">← Back to Datone home</a>
-  </div>
-</section>
-
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="/" aria-label="Datone home"><svg class="lmk" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="none" stroke="#4E7A4E" stroke-width="16" stroke-linecap="round" stroke-dasharray="234 43" transform="rotate(-17.5 60 60)"/><circle cx="91.1" cy="28.9" r="9" fill="#16181D"/></svg><span>DAT<span class="o">O</span>NE</span></a>
+  <div class="links"><a href="/#what">What it does</a><a href="/#proof">Live today</a><a href="/#path">The path</a><a href="/spec">Spec</a><a href="/faq">FAQ</a><a href="/#contact">Contact</a></div>
+</div></nav>
+<main><div class="wrap"><div class="doc">
+<h1>Request to join Datone</h1>
+<p class="lead">Tell us about your company and the AI your people already use. We set up each company with you.</p>
+<ol>
+<li>Send this form.</li>
+<li>We reply by email and look at how your company works today.</li>
+<li>Together we set up your company, your first people and your first agents, each with a role and limits.</li>
+</ol>
+<form id="join" autocomplete="on">
+<label>Your name<input name="name" required maxlength="120" autocomplete="name"></label>
+<label>Company<input name="company" required maxlength="160" autocomplete="organization"></label>
+<label>Industry<select name="industry" required><option value="">Choose one</option><option>Consulting</option><option>Design</option><option>Education</option><option>Exhibition</option><option>Fabrication</option><option>Finance</option><option>Healthcare</option><option>Human Resources</option><option>Logistics</option><option>Manufacturing</option><option>Media</option><option>Retail</option><option>Technology</option><option>Other</option></select></label>
+<label>Work email<input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+<label>Which systems and AI assistants do you use now? (optional)<textarea name="message" rows="4" maxlength="3500"></textarea></label>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Send request</button>
+<div class="err" role="alert"></div>
+</form>
+<div class="ok" id="sent" role="status" hidden><b>Request sent. Thank you.</b><p>We read every request and will reply by email.</p></div>
+<p>Prefer email? Write to <a href="mailto:info@cycgroup.ai">info@cycgroup.ai</a>.</p>
+</div></div></main>
+<footer><div class="wrap"><div>&copy; 2026 Datone Protocol. Open specification.</div><div class="links"><a href="/spec">Spec</a><a href="/faq">FAQ</a><a href="https://github.com/artsolute/datone">GitHub</a><a href="https://cycgroup.ai">CYC Group</a></div></div></footer>
 <script>
-const form = document.getElementById("register-form");
-const submitBtn = document.getElementById("submit-btn");
-const submitText = document.getElementById("submit-text");
-const submitSpinner = document.getElementById("submit-spinner");
-const resultEl = document.getElementById("result");
-
-const BACKEND = "https://datonemcp.artsolutemediagroup.com";
-
-const DOMAINS = ["consulting","design","education","exhibition","fabrication","finance","healthcare","human-resource","logistics","manufacturing","media","other","retail","technology"];
-
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-
-  const name = document.getElementById("entity-name").value.trim();
-  const domain = document.getElementById("entity-domain").value;
-  const adminEmail = document.getElementById("admin-email").value.trim();
-
-  // Client-side validation
-  if (!name || name.length < 2) {
-    showResult("error", "Please enter a valid entity name (at least 2 characters).");
-    return;
-  }
-  if (!DOMAINS.includes(domain)) {
-    showResult("error", "Please select a domain.");
-    return;
-  }
-  if (!adminEmail || !adminEmail.includes("@")) {
-    showResult("error", "Please enter a valid email address.");
-    return;
-  }
-
-  // Loading state
-  submitBtn.disabled = true;
-  submitText.style.display = "none";
-  submitSpinner.style.display = "inline";
-  resultEl.style.display = "none";
-
-  try {
-    const res = await fetch(`${BACKEND}/v1/entities/register`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, domain, admin_email: adminEmail }),
-    });
-
-    const body = await res.json();
-
-    if (res.status === 202) {
-      showResult("success", `
-        <strong>Check your email for a verification link.</strong><br><br>
-        We sent it to <code>${escapeHtml(adminEmail)}</code>.
-        Your entity slug: <code>${escapeHtml(body.entity_slug || "")}</code>.<br><br>
-        Click the link in the email to activate your entity and receive your agent token.
-      `);
-      form.reset();
-    } else if (res.status === 409) {
-      showResult("warning", `
-        Entity name already registered or pending verification.
-        Contact <a href="/#contact">the contact form on datone.live</a> for assistance.
-      `);
-    } else if (res.status === 429) {
-      showResult("warning", `
-        Too many recent registrations from this email.
-        Please retry in an hour, or contact <a href="/#contact">the contact form on datone.live</a>.
-      `);
-    } else {
-      showResult("error", `
-        ${escapeHtml(body.error?.message || body.detail || "Unexpected error")}.<br>
-        Try again or contact <a href="/#contact">the contact form on datone.live</a>.
-      `);
-    }
-  } catch (err) {
-    showResult("error", `
-      Network error: ${escapeHtml(err.message)}.<br>
-      Please retry or contact <a href="/#contact">the contact form on datone.live</a>.
-    `);
-  } finally {
-    submitBtn.disabled = false;
-    submitText.style.display = "inline";
-    submitSpinner.style.display = "none";
-  }
-});
-
-function showResult(type, html) {
-  resultEl.className = `result-msg show ${type}`;
-  resultEl.innerHTML = html;
-  resultEl.scrollIntoView({ behavior: "smooth", block: "center" });
-}
-
-function escapeHtml(str) {
-  const el = document.createElement("span");
-  el.textContent = str;
-  return el.innerHTML;
-}
+(function(){
+  var f=document.getElementById('join'),b=f.querySelector('button'),e=f.querySelector('.err');
+  function fail(m){e.textContent=m;b.disabled=false;b.textContent='Send request';}
+  f.addEventListener('submit',function(ev){ev.preventDefault();
+    var v=function(k){return f.elements[k].value.trim();};
+    b.disabled=true;b.textContent='Sending\u2026';e.textContent='';
+    fetch('/api/consume/inquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+      name:v('name'),company:v('company'),email:v('email'),website:f.elements.website.value,
+      message:'[Request to join] Industry: '+v('industry')+'\n'+v('message')})})
+    .then(function(r){return r.json();})
+    .then(function(j){if(j&&j.ok){f.hidden=true;f.style.display='none';document.getElementById('sent').hidden=false;}
+      else fail((j&&j.error)||'The request was not sent. Please try again, or write to info@cycgroup.ai.');})
+    .catch(function(){fail('The request was not sent. Please try again, or write to info@cycgroup.ai.');});
+  });
+})();
 </script>
 </body>
 </html>

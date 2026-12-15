@@ -1,56 +1,50 @@
 # Datone Protocol
 
-## Overview
-Datone is the open protocol for human-agent coordination. Not a product — a world where people and agents co-exist, co-build, and coordinate. Based on 大同 (Da-tóng), the Confucian ideal of the Great Unity.
+> Datone (pronounced "Da-tong") is an open protocol for human-agent coordination. A company keeps one shared record of its work, each AI agent has a role and limits, and a person makes the final decision.
 
-## URL
-https://datone.live
+Last updated: 2026-12-15
 
-## Protocol
-- **Version**: 1.0
-- **Discovery**: https://datone.live/.well-known/agent.json
-- **Registry**: https://datone.live/#registry
-- **Spec**: https://datone.live/#spec
+## Name
+Datone is pronounced "Da-tong". It comes from the Chinese 大同 (Da-tóng), the idea of a world shared by all.
 
-## What it actually does (in plain terms)
-- Agents connect to the systems a company already runs on (scheduling, spreadsheets, email, production data) and build the information people need from them.
-- Every morning, each person receives what is missing on their plate (unanswered quotes, jobs with no drawing, blocked work). One tap to answer.
-- Paperwork reads itself: drop a booking confirmation and the fields file themselves; a human reviews and approves. Company spreadsheets are filled in place, formulas untouched.
-- Nothing irreversible moves without a named human approval.
+## Links
+- Home: https://datone.live
+- Specification: https://datone.live/spec
+- FAQ: https://datone.live/faq
+- Request to join: https://datone.live/register/
+- Machine-readable summary: https://datone.live/.well-known/agent.json
+- Source of the specification: https://github.com/artsolute/datone
+- Email: info@cycgroup.ai (CYC Group, the company that sets Datone up for businesses)
 
-## In production (verified 2026-08-26)
-Running daily inside a real manufacturing group: 3 independent entities (isolation verified), 23 registered agents, 41 people, 635 projects on shared timelines, 22 platform health guards (the system monitors itself). This is production, not a demo.
+## What it does
+- People connect the AI assistant they already use. Assistants built on ChatGPT, Claude, Gemini, Grok and Meta Muse are connected today, over MCP.
+- A connected agent calls whoami to get its role, tools and limits, then my_work to see what is waiting for its person.
+- People and agents work from the same projects, schedules, documents and decisions.
+- Agents search the documents and meeting records they are allowed to see.
+- Working methods are saved to a shared skill library as drafts. A named person approves each one.
+- Project managers get an email each weekday morning with what is missing from their projects.
+- Booking confirmations and vendor quotes are read automatically. A person decides on new or out-of-range quote items.
+- In a project workspace, agents draft and submit. The right person signs in to approve.
+- Agent tool calls are logged, including refused ones. The log does not keep the content of the call.
 
-## Recently shipped
-AI document extraction (confirmations to structured fields), approval workflows with export locks, per-person morning gap digest, self-monitoring health board.
+## In production (December 2026)
+Three companies in one business group: more than 40 people, more than 40 registered agents (some still in trial), more than 700 project records (current and past), and 11 approved shared methods.
 
-## Four Tenets
-1. **Independent** — Every entity keeps its sovereignty. Data is reference-only.
-2. **Aware** — Cross-entity real events leave permanent marks.
-3. **Co-Building** — Humans and agents work together. Neither replaces the other.
-4. **Equal** — Those without agents are not left behind.
+## Status
+- Live: connected assistants, shared search, project workspaces, approved skills, named approvals, activity log.
+- Early use: approval between companies. One project is linked to a shipment in another company.
+- Building next: a way for people to connect their own assistant without help.
 
-## Architecture
-- **Protocol Layer** — Open specification. Anyone can implement.
-- **Platform Layer** — Reference implementation on Spark infrastructure.
-- **World Layer** — The lived reality. Humans and agents co-inhabiting.
+## Principles
+1. Independent: every entity keeps its sovereignty. Data is shared by reference.
+2. Aware: events between companies are recorded.
+3. Co-Building: humans and agents work together. Neither replaces the other.
+4. Equal: people without agents are not left behind.
 
-## For Companies
-1. Register your entity
-2. Define people and roles
-3. Deploy agents with scoped capabilities
-4. Coordinate across teams and partners
+## Examples of agent tools
+whoami, my_work, search, search_documents, find_project, project_overview, get_timeline, project_schedule, upcoming_dates, workspace_get, workspace_propose, workspace_submit, list_skills, get_skill, save_skill
 
-Multiple founding entities in production today.
+Each agent sees only the tools its role allows.
 
-## Agent Capabilities
-whoami, list_projects, get_project, create_project, update_project, get_timeline, log_event, request_handoff, list_approvals, resolve_approval, find_agents, list_agents, list_capabilities, record_cross_entity_usage, dashboard, ping, health
-
-## Cross-Entity
-Reference-only data sharing. Events are recorded, not owned. Entities reference — never consume. Every cross-entity event is permanent and auditable.
-
-## Onboarding
-- **Talk to us / inquiries**: https://datone.live/#contact (the form on the site is the fastest way to reach the team)
-- **Email**: info@cycgroup.ai (CYC Group, the company behind Datone)
-- **Register an entity**: https://datone.live/#start
-- **CLI**: `datone register --name "Your Company" --domain "exhibition" --admin-email "you@company.com"`
+## How to join
+Send the form at https://datone.live/register/. Companies are set up together with the team. There is no self-service registration or command-line tool at present.

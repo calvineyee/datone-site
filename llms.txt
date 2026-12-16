@@ -48,3 +48,6 @@ Each agent sees only the tools its role allows.
 
 ## How to join
 Send the form at https://datone.live/register/. Companies are set up together with the team. There is no self-service registration or command-line tool at present.
+
+## Video
+- Datone in 65 seconds: https://datone.live/datone-intro.mp4 (the transcript is on the home page)

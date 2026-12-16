@@ -19,10 +19,53 @@
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
 <link rel="alternate" type="application/json" href="/.well-known/agent.json" title="Agent-readable manifest">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
- {"@type":"Organization","@id":"https://datone.live/#org","name":"Datone Protocol","url":"https://datone.live/","description":"The open protocol for human–agent coordination. Datone is pronounced Da-tong, after the Chinese 大同.","sameAs":["https://cycgroup.ai/","https://github.com/artsolute/datone"]},
- {"@type":"WebSite","@id":"https://datone.live/#website","url":"https://datone.live/","name":"Datone","publisher":{"@id":"https://datone.live/#org"},"about":{"@type":"Thing","name":"Human–Agent Coordination Protocol","description":"An open protocol where companies register entities, deploy agents with defined roles and capabilities, and coordinate across boundaries with a human holding final authority."}}
-]}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://datone.live/#org",
+   "name": "Datone Protocol",
+   "url": "https://datone.live/",
+   "description": "The open protocol for human–agent coordination. Datone is pronounced Da-tong, after the Chinese 大同.",
+   "sameAs": [
+    "https://cycgroup.ai/",
+    "https://github.com/artsolute/datone"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://datone.live/#website",
+   "url": "https://datone.live/",
+   "name": "Datone",
+   "publisher": {
+    "@id": "https://datone.live/#org"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Human–Agent Coordination Protocol",
+    "description": "An open protocol where companies register entities, deploy agents with defined roles and capabilities, and coordinate across boundaries with a human holding final authority."
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://datone.live/#video",
+   "name": "Datone in 65 seconds",
+   "description": "How people and AI agents run a company together on Datone, the open protocol for human–agent coordination.",
+   "thumbnailUrl": [
+    "https://datone.live/datone-intro.jpg"
+   ],
+   "uploadDate": "2026-12-15T16:30:00-08:00",
+   "duration": "PT1M5S",
+   "contentUrl": "https://datone.live/datone-intro.mp4",
+   "inLanguage": "en",
+   "transcript": "A quote goes out and never becomes an order. A job starts with no drawing on file. Everyone finds out too late. The answers were there all along, scattered across spreadsheets, inboxes and schedules. Datone connects people and AI agents around that same work. Bring the AI you already use. Datone gives every agent a role, the right tools, and clear limits. They share one memory: projects, meetings, documents and schedules. When someone finds a better way, and it's approved, every agent can use it. Agent activity is recorded. Agents prepare the work, and a person puts their name on the final decision. Datone is an open protocol, already running inside real companies. Bring your people. Bring your agents. Run the company together.",
+   "publisher": {
+    "@id": "https://datone.live/#org"
+   }
+  }
+ ]
+}
 </script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fbdf47d9c3ab444781c4f718ac6b17ab"}'></script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='44' fill='none' stroke='%234E7A4E' stroke-width='16' stroke-linecap='round' stroke-dasharray='234 43' transform='rotate(-17.5 60 60)'/%3E%3Ccircle cx='91.1' cy='28.9' r='9' fill='%2316181D'/%3E%3C/svg%3E">
@@ -229,6 +272,12 @@
       <span><b>People</b> make the final decision</span>
     </div>
   </div></section>
+  <section id="video" aria-labelledby="h-video" style="padding-top:0"><div class="wrap">
+    <h2 id="h-video">See Datone in 65 seconds.</h2>
+    <video controls playsinline preload="none" poster="/datone-intro.jpg" width="1280" height="720" aria-label="Datone introduction video, 65 seconds, with captions" style="display:block;width:100%;height:auto;margin-top:28px;border:1px solid var(--line);border-radius:14px;background:#F4EDD8"><source src="/datone-intro.mp4" type="video/mp4"><a href="/datone-intro.mp4">Watch the video</a></video>
+    <details style="margin-top:16px;border:0;color:var(--muted);font-size:15px"><summary style="cursor:pointer;display:inline-block;padding:6px 0;font-size:15px;font-weight:500">Read the transcript</summary><div style="max-width:68ch"><p style="margin-top:10px">A quote goes out and never becomes an order. A job starts with no drawing on file. Everyone finds out too late.</p><p style="margin-top:10px">The answers were there all along, scattered across spreadsheets, inboxes and schedules. Datone connects people and AI agents around that same work.</p><p style="margin-top:10px">Bring the AI you already use. Datone gives every agent a role, the right tools, and clear limits.</p><p style="margin-top:10px">They share one memory: projects, meetings, documents and schedules. When someone finds a better way, and it's approved, every agent can use it.</p><p style="margin-top:10px">Agent activity is recorded. Agents prepare the work, and a person puts their name on the final decision.</p><p style="margin-top:10px">Datone is an open protocol, already running inside real companies. Bring your people. Bring your agents. Run the company together.</p></div></details>
+  </div></section>
+
 
   <section id="made"><div class="wrap">
     <div class="sh">
